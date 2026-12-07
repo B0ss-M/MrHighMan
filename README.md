@@ -68,3 +68,11 @@ release.
   are listed and not opened.
 
 See USER_GUIDE_2.3.1 for details.
+
+## Trademarks
+
+Omni Sampler is an independent project. It is not endorsed by, sponsored by or affiliated with any company, product
+or person named in this repository, its releases or its documentation, including Akai Professional, inMusic, E-mu,
+Roland, Korg, Native Instruments, Arturia, Ensoniq, Kurzweil, Yamaha and the makers of the sample formats it reads.
+All product and company names are trademarks or registered trademarks of their respective holders. They are used
+only to identify the hardware, software and file formats that Omni Sampler works with.
