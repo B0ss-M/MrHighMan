@@ -25,4 +25,4 @@ Trademarks
 "Omni Sampler", "Omni Sampler 2", "Ω2", "ΩS2" and "Ω Sampler 2" are trademarks of MR HighMan. Akai Professional
 and MPC are trademarks of inMusic Brands. All other product names (Serum, Vital, Kontakt, Logic, Reason, Roland,
 Korg, Kurzweil, E-mu, Ensoniq, Yamaha and others) are trademarks of their owners, used only to name the file
-formats Omni Sampler reads. Omni Sampler is not affiliated with or endorsed by any of them.
+formats Omni Sampler reads. Omni Sampler is not endorsed by, sponsored by or affiliated with any of them.
